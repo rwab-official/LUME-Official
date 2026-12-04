@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3c72"/>
+      <stop offset="100%" stop-color="#2a5298"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#3a7bd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="100" fill="url(#bgGrad)"/>
+  <circle cx="250" cy="250" r="160" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="12"/>
+  <polygon points="250,110 370,320 130,320" fill="none" stroke="url(#textGrad)" stroke-width="18" stroke-linejoin="round"/>
+  <text x="250" y="425" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="4">LUME</text>
+</svg>
