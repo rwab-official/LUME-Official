@@ -11,8 +11,11 @@
         .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-top: 20px; text-align: left; }
         .center { text-align: center; }
         .info-box { background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 15px 0; font-family: monospace; font-size: 14px; word-break: break-all; border-left: 4px solid #3498db; }
-        .btn { display: inline-block; background: #3498db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; margin-top: 15px; font-weight: bold; }
+        .btn-group { display: flex; flex-direction: column; gap: 10px; align-items: center; margin-top: 20px; }
+        .btn { display: inline-block; background: #3498db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; width: 280px; }
         .btn:hover { background: #2980b9; }
+        .btn-secondary { background: #2ecc71; }
+        .btn-secondary:hover { background: #27ae60; }
     </style>
 </head>
 <body>
@@ -44,9 +47,11 @@
         <p><strong>LUME Reserve Oracle Contract:</strong></p>
         <div class="info-box">0x05dB2E2F174949b7C76A9835691204aBbf549a27</div>
 
-        <div class="center">
-            <a href="LUME%20Token%20&%20LUMEReserveOracle%20Complete%20Technical%20Catalog.pdf" class="btn" download>Download Complete Technical Catalog (PDF)</a>
+        <div class="btn-group">
+            <a href="LUME%20Token%20&%20LUMEReserveOracle%20Complete%20Technical%20Catalog.pdf" class="btn" download>Download Technical Catalog (PDF)</a>
+            <a href="logo.svg" class="btn btn-secondary" download>Download Official Logo (SVG)</a>
         </div>
     </div>
 </body>
 </html>
+
