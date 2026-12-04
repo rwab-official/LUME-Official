@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LUME Token | Official Portal</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; text-align: center; background-color: #f4f7f6; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 850px; margin: 0 auto; padding: 20px; text-align: center; background-color: #f4f7f6; }
         .logo { width: 120px; height: 120px; margin: 20px auto; }
         h1 { color: #2c3e50; }
-        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-top: 20px; }
-        .btn { display: inline-block; background: #3498db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; margin-top: 20px; font-weight: bold; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-top: 20px; text-align: left; }
+        .center { text-align: center; }
+        .info-box { background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 15px 0; font-family: monospace; font-size: 14px; word-break: break-all; border-left: 4px solid #3498db; }
+        .btn { display: inline-block; background: #3498db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; margin-top: 15px; font-weight: bold; }
         .btn:hover { background: #2980b9; }
     </style>
 </head>
@@ -19,14 +21,32 @@
         <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#3498db"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="20" font-weight="bold">LUME</text></svg>
     </div>
 
-    <div class="card">
+    <div class="center">
         <h1>LUME Official Portal</h1>
-        <p>Developer: <strong>Rasool Radnezhad</strong></p>
-        <p>LUME is an autonomous token project on BNB Smart Chain, managed independently. The project focuses on transparent reserve reporting through the LUMEReserveOracle.</p>
-        <p><strong>Contract:</strong> 0x8A8A5Fc0FBF19412c39e86D52975e964A82eb681</p>
-        
-        <a href="LUME%20Token%20&%20LUMEReserveOracle%20Complete%20Technical%20Catalog.pdf" class="btn" download>Download Technical Catalog (PDF)</a>
+        <p>Independent Creator & Developer: <strong>Rasool Radnezhad</strong> (Contact: rasoolradnezhad9094@gmail.com)</p>
+    </div>
+
+    <div class="card">
+        <h3>About LUME Project</h3>
+        <p>LUME is an autonomous digital asset deployed on the BNB Smart Chain (Chain ID: 56), designed and managed independently. The ecosystem features verifiable on-chain reserve tracking via the LUMEReserveOracle contract.</p>
+
+        <h3>Network & Technical Specs</h3>
+        <ul>
+            <li><strong>Network:</strong> BNB Smart Chain Mainnet (BSC)</li>
+            <li><strong>Compiler:</strong> Solidity v0.8.20 (Verified on BscScan)</li>
+            <li><strong>Total Supply:</strong> 100,000,000 LUME</li>
+        </ul>
+
+        <h3>Smart Contracts</h3>
+        <p><strong>LUME Token Contract:</strong></p>
+        <div class="info-box">0x8A8A5Fc0FBF19412c39e86D52975e964A82eb681</div>
+
+        <p><strong>LUME Reserve Oracle Contract:</strong></p>
+        <div class="info-box">0x05dB2E2F174949b7C76A9835691204aBbf549a27</div>
+
+        <div class="center">
+            <a href="LUME%20Token%20&%20LUMEReserveOracle%20Complete%20Technical%20Catalog.pdf" class="btn" download>Download Complete Technical Catalog (PDF)</a>
+        </div>
     </div>
 </body>
 </html>
-
